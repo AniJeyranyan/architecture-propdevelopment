@@ -1,25 +1,5 @@
 # Task 3. External integrations
 
-## Assignment (translated)
-
-PropDevelopment wants to expand its services for owners and residents by adding new **smart home** services, which a partner is ready to provide. The business has agreed on the specification, and two services were chosen:
-
-- **Smart intercom.** Classic video intercom features (opening on a call), plus recognition of users by biometrics (face), automatically opening the door if they're allowed into the building.
-- **Smart barrier.** Classic barrier control, plus automatic entry when it recognizes the plate of a car that's allowed in.
-
-The new services must be available through the existing mobile app that owners use.
-
-What to do:
-
-1. Prepare a **C4 context diagram** that shows the context the new business functions will work in.
-2. Update the PropDevelopment **container diagram** to show the changes you propose to the company's system landscape for the new functions.
-3. Write a **list of requirements** for the external integrations:
-   - describe the security requirements;
-   - identify the authentication and authorization protocols;
-   - describe how the company's systems and the external platform will interact.
-
-Upload the context diagram, the updated container diagram and the requirements list to the `Task3` directory.
-
 ## Deliverables
 
 | File | Contents |
